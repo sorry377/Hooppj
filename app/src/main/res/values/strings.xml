@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">RootForge</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ศูนย์ควบคุม</string>
+    <string name="nav_apps">จัดการแอป</string>
+    <string name="nav_guide">วิธีรูท</string>
+    <string name="nav_logs">บันทึก</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">RootForge Core</string>
+    <string name="dashboard_subtitle">ระบบตรวจสอบสิทธิ์ Superuser และความพร้อมของเคอร์เนล</string>
+    <string name="btn_one_tap_root">ตรวจสอบ &amp; เปิดใช้ Root</string>
+    <string name="btn_recheck_root">สแกนระบบซ้ำ</string>
+    <string name="btn_checking_root">กำลังตรวจสอบระบบ…</string>
+    <string name="btn_go_to_guide">ดูวิธีรูทสำหรับรุ่นนี้</string>
+    <string name="btn_run_diag">ทดสอบคำสั่ง Root (id)</string>
+    <string name="status_rooted">สิทธิ์ Root พร้อมใช้งาน (uid=0)</string>
+    <string name="status_not_rooted">ยังไม่พบสิทธิ์ Root ในระบบ</string>
+    <string name="status_denied">คำขอสิทธิ์ Root ถูกปฏิเสธ</string>
+    <string name="status_checking">กำลังเชื่อมต่อ SU Daemon…</string>
+    <string name="status_idle">แตะปุ่มด้านล่างเพื่อตรวจจับและขอสิทธิ์ Root</string>
+    <string name="section_telemetry">ข้อมูลเชิงลึกของอุปกรณ์</string>
+    <string name="section_quick_tools">เครื่องมือตรวจสอบเคอร์เนล</string>
+
+    <!-- Apps -->
+    <string name="apps_title">เลือกแอปให้สิทธิ์ Root</string>
+    <string name="apps_search_hint">ค้นหาชื่อแอปหรือแพ็กเกจ…</string>
+    <string name="filter_all">ทั้งหมด</string>
+    <string name="filter_user">แอปผู้ใช้</string>
+    <string name="filter_system">แอประบบ</string>
+    <string name="filter_granted">อนุญาตแล้ว</string>
+    <string name="policy_grant">อนุญาต (Grant)</string>
+    <string name="policy_ask">ถามก่อน (Ask)</string>
+    <string name="policy_deny">ปฏิเสธ (Deny)</string>
+    <string name="apps_empty_title">ไม่พบแอปที่ตรงกับตัวกรอง</string>
+    <string name="apps_empty_desc">ลองล้างคำค้นหา หรือเลือกแท็บทั้งหมด</string>
+
+    <!-- Guide -->
+    <string name="guide_title">คู่มือการรูทเฉพาะเครื่อง</string>
+    <string name="guide_device_profile">โปรไฟล์เครื่องที่ตรวจพบ</string>
+    <string name="guide_copy_cmd">คัดลอกคำสั่ง</string>
+    <string name="guide_copied">คัดลอกคำสั่งแล้ว</string>
+
+    <!-- Logs -->
+    <string name="logs_title">บันทึกการทำงาน (SU Audit)</string>
+    <string name="logs_clear">ล้างบันทึก</string>
+    <string name="logs_empty_title">ยังไม่มีประวัติคำสั่ง</string>
+    <string name="logs_empty_desc">เมื่อคุณกดปุ่มตรวจสอบ Root หรือเปลี่ยนสิทธิ์แอป ระบบจะบันทึกผลการทำงานจริงที่นี่</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "RootForge",
+  "description": "ระบบตรวจสอบ Root และจัดการสิทธิ์ Superuser สำหรับแอป Android พร้อมคู่มือการรูทเฉพาะรุ่นอย่างละเอียด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
